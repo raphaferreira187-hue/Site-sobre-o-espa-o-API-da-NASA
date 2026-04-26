@@ -1,0 +1,32 @@
+body, html /* chamamos o body e o html para garantir que a imagem de fundo cubra toda a tela, mesmo que o conteúdo seja menor
+ que a altura da janela */{
+    margin: 0;
+    padding: 0;
+    background-color: #050a30;
+    Background-image:url('/espaso.gif');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed !important;
+    min-height: 100vh;
+    width: 100%;
+}
+
+#root /* chamamos o root para garantir que a estrutura da aplicação do React acompanhe o tamanho da janela
+deixando mais responsivo. */{
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, p, span, label/*chamamos esses elementos para garantir que todos os textos sejam legiveis no fundo escuro,
+aplicando uma cor clara e um leve sombreado para destacar as letras.*/ {
+    color: white !important;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.container /* estilizamos a classe container para criar um efeito de caixa com fundo semitransparente, bordas arredondadas e um
+ leve desfoque para facilitar a leitura */{
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    margin-top: 30px;
+}
