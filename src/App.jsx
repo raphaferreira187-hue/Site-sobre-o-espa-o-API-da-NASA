@@ -28,15 +28,26 @@ function App() {
     <div className="row">
       <div className="col-md-6">
         {nasa.media_type === 'video'?(
-          <iframe
-          src={nasa.url}
-          title={nasa.title}
-          frameBorder="0"
-          allow="autoplay; encrypted-media"
-          allowFullScreen
-          className="img-fluid rounded"
-          style={{width:'100%', minHeight:'350px'}}
-        ></iframe>
+          
+  
+  nasa.url.includes('youtube.com') || nasa.url.includes('vimeo.com') ? (
+ 
+    <div className="ratio ratio-16x9">
+      <iframe
+        src={nasa.url.replace("watch?v=", "embed/")}
+        title={nasa.title}
+        allowFullScreen
+        className="rounded"
+      ></iframe>
+    </div>
+  ) : (
+   
+    <video controls className="img-fluid rounded shadow" style={{ width: '100%' }}>
+      <source src={nasa.url} type="video/mp4" />
+      Seu navegador não suporta vídeos.
+    </video>
+  )
+
         
         ) : (
           <img src={nasa.url} className="img-fluid rounded" alt={nasa.title} />
