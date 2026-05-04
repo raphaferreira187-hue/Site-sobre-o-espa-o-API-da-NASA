@@ -10,7 +10,7 @@
 padding-top: 8px !important;
 padding-bottom: 8px !important;
 }
-.navbar .navbar-brand.titulo /* aqui estilizamos o título da nav bar, aplicando uma fonte grande, transformando o texto para maiúsculas,
+.navbar .navbar-brand.titulo /* aqui estilizamos o título da nav bar, aplicando uma fonte grande, deixando o texto com letras maiúsculas,
  adicionando um espaçamento entre as letras e um efeito de brilho para destacar o título no fundo escuro.*/{
 
     font-size: 30px;

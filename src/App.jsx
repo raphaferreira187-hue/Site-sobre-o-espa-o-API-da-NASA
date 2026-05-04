@@ -27,7 +27,21 @@ function App() {
   {nasa ? (
     <div className="row">
       <div className="col-md-6">
-        <img src={nasa.url} className="img-fluid rounded" alt={nasa.title} />
+        {nasa.media_type === 'video'?(
+          <iframe
+          src={nasa.url}
+          title={nasa.title}
+          frameBorder="0"
+          allow="autoplay; encrypted-media"
+          allowFullScreen
+          className="img-fluid rounded"
+          style={{width:'100%', minHeight:'350px'}}
+        ></iframe>
+        
+        ) : (
+          <img src={nasa.url} className="img-fluid rounded" alt={nasa.title} />
+        )}
+        
       </div>
       <div className="col-md-6 text-white text-start">
         <h2>{nasa.title}</h2>
